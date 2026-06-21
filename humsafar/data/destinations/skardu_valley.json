@@ -1,0 +1,106 @@
+{
+  "name": "Skardu Valley",
+  "type": [
+    "Mountains",
+    "Lake",
+    "Valley",
+    "Forest"
+  ],
+  "distance_from_reference": {
+    "distance_km": 443,
+    "drive_time": "~9 hours drive from Islamabad"
+  },
+  "coordinates": {
+    "lat": 35.2975,
+    "lon": 75.6333
+  },
+  "best_time_to_visit": "June to September",
+  "budget_range": "Mid",
+  "key_locations": [
+    "Katpana Desert",
+    "Upper Kachura Lake",
+    "Shangrila Lake",
+    "Kharpocho Fort",
+    "Deosai National Park"
+  ],
+  "activities": [
+    "Katpana cold desert safari",
+    "Upper Kachura cliff diving",
+    "Shangrila Lake boating",
+    "Kharpocho Fort hiking",
+    "Deosai National Park brown bear safari"
+  ],
+  "hotels": [
+    {
+      "name": "Hotel Dewanekhas Skardu",
+      "price_tier": "Mid",
+      "description": "3-star (rating 4.4), ~PKR 6500/night. Amenities: Attached Bath, Free Parking, Traditional Restaurant, Hot Water."
+    },
+    {
+      "name": "Himmel Skardu by Luxus",
+      "price_tier": "High",
+      "description": "5-star (rating 4.8), ~PKR 52000/night. Amenities: Panoramic Mountain Views, Luxury Bedding, Airport Shuttle, Smart Room Controls."
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Shangrila Resort Restaurant",
+      "cuisine": "Pakistani",
+      "price_tier": "Mid"
+    },
+    {
+      "name": "Kachura Restaurant",
+      "cuisine": "Local",
+      "price_tier": "Low"
+    },
+    {
+      "name": "Polo Lounge",
+      "cuisine": "Continental",
+      "price_tier": "High"
+    }
+  ],
+  "essentials": [
+    "Warm clothing",
+    "Hiking boots",
+    "Sunscreen",
+    "Water bottle",
+    "First aid kit",
+    "Camera",
+    "Binoculars"
+  ],
+  "shopping": [
+    "Handmade woolen shawls",
+    "Traditional handicrafts",
+    "Local dried fruits",
+    "Karakoram stone jewelry"
+  ],
+  "hidden_gems": [
+    "Sheosar Lake",
+    "Ratti Gali Lake",
+    "Basho Valley",
+    "Khaplu Palace"
+  ],
+  "province": "Gilgit-Baltistan",
+  "description": "The high-altitude climbing capital of Pakistan. It features a unique mountain ecosystem where sub-zero alpine environments meet the rolling sand dunes of Katpana Desert, surrounded by the Karakoram giants.",
+  "off_season": "November to March (Sub-zero freeze, frequent flight cancellations due to low visibility)",
+  "weather_by_season": {
+    "summer": "10°C to 25°C, pleasant and breezy mountain weather",
+    "autumn": "0°C to 12°C, cold winds with clear sunny days",
+    "winter": "-15°C to 2°C, extreme sub-zero environment across the desert plains"
+  },
+  "entry_and_permit_information": "No general permits for urban limits. Deosai National Park requires localized wildlife conservation entry tickets. Foreign tourists must register paperwork at the local intelligence office before venturing toward high-altitude base camps.",
+  "nearest_airport": "Skardu International Airport (KDU)",
+  "local_transportation_options": [
+    "4x4 Prado",
+    "Local Toyota Taxis",
+    "EPI Vans"
+  ],
+  "recommended_duration_days": 6,
+  "tags": [
+    "cold-desert",
+    "lakes",
+    "plateaus",
+    "climbing",
+    "high-altitude"
+  ]
+}

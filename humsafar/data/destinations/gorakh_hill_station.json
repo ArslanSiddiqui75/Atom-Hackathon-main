@@ -1,0 +1,92 @@
+{
+  "name": "Gorakh Hill Station",
+  "type": [
+    "Mountains"
+  ],
+  "distance_from_reference": {
+    "distance_km": 1416,
+    "drive_time": "~28 hours by road from Islamabad (flying recommended via Sukkur Airport (SKZ))"
+  },
+  "coordinates": {
+    "lat": 26.8522,
+    "lon": 67.2194
+  },
+  "best_time_to_visit": "October to March (Chilly high-altitude desert nights)",
+  "budget_range": "Low",
+  "key_locations": [
+    "Gorakh Hill Station",
+    "Kirthar Mountains",
+    "Benazir Viewpoint"
+  ],
+  "activities": [
+    "High-desert stargazing runs",
+    "Plateau ridge camping",
+    "Benazir Viewpoint sunset tracking",
+    "4x4 steep pass off-roading"
+  ],
+  "hotels": [
+    {
+      "name": "Gorakh Hill Development Authority Resort",
+      "price_tier": "Low",
+      "description": "2-star (rating 3.7), ~PKR 6000/night. Amenities: Standard Brick Rooms, Basic Bedding, Attached Shower, On-site Local Cafe."
+    },
+    {
+      "name": "Gorakh Mountain Peak Campsite",
+      "price_tier": "Low",
+      "description": "1-star (rating 4.0), ~PKR 3500/night. Amenities: All-weather Pitch Tents, Foam Bedding Strips, Shared Washrooms Access."
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Gorakh Hill Cafe",
+      "cuisine": "Pakistani",
+      "price_tier": "Mid"
+    },
+    {
+      "name": "Desert Diner",
+      "cuisine": "Barbecue",
+      "price_tier": "Low"
+    }
+  ],
+  "essentials": [
+    "Warm clothing",
+    "Sturdy hiking boots",
+    "Camping gear",
+    "Flashlight",
+    "Sunscreen",
+    "Water bottles",
+    "First aid kit"
+  ],
+  "shopping": [
+    "Local handicrafts",
+    "Traditional Sindhi shawls",
+    "Handmade jewelry",
+    "Desert herbs and spices"
+  ],
+  "hidden_gems": [
+    "Hidden waterfalls near the plateau",
+    "Secluded camping spots along the ridge",
+    "Local shepherds' camps"
+  ],
+  "province": "Sindh",
+  "description": "Situated at an elevation of 5,688 feet in the Kirthar Mountains, it serves as the highest point in Sindh. This unique location provides a cool escape from the surrounding plains, offering vast high-desert views and clear night skies.",
+  "off_season": "June to August (Hot daytime mountain winds with low cloud cover)",
+  "weather_by_season": {
+    "summer": "22°C to 38°C, warm sunny days with sudden high-velocity plateau winds",
+    "autumn": "12°C to 28°C, cool desert evenings with excellent sunset horizons",
+    "winter": "0°C to 15°C, surprisingly cold winter snaps with frequent sub-zero wind chills"
+  },
+  "entry_and_permit_information": "Free public access to the mountain ridges. Security checks are located at Wahi Pandhi base station prior to driving up the switchbacks. It is highly recommended to use local 4x4 drivers due to the steep terrain.",
+  "nearest_airport": "Sukkur Airport (SKZ)",
+  "local_transportation_options": [
+    "4x4 Mountain Jeep Shuttles"
+  ],
+  "recommended_duration_days": 2,
+  "tags": [
+    "hills",
+    "desert-mountains",
+    "stargazing",
+    "viewpoints",
+    "weekend-getaway"
+  ]
+}

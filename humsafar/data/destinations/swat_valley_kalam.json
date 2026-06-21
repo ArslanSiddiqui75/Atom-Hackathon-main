@@ -1,0 +1,109 @@
+{
+  "name": "Swat Valley (Kalam)",
+  "type": [
+    "Mountains",
+    "River",
+    "Lake",
+    "Valley",
+    "Forest"
+  ],
+  "distance_from_reference": {
+    "distance_km": 307,
+    "drive_time": "~6 hours drive from Islamabad"
+  },
+  "coordinates": {
+    "lat": 35.4944,
+    "lon": 72.5878
+  },
+  "best_time_to_visit": "May to September (Cool escapes), January to February (Winter snow sports)",
+  "budget_range": "Mid",
+  "key_locations": [
+    "Kalam",
+    "Mahodand Lake",
+    "Malam Jabba",
+    "Ushu Forest",
+    "Swat River",
+    "Boyun Village"
+  ],
+  "activities": [
+    "Malam Jabba ski resort runs",
+    "Mahodand Lake boat tracking",
+    "Ushu Forest nature hikes",
+    "Swat River trout fishing",
+    "Boyun Village viewpoint trekking"
+  ],
+  "hotels": [
+    {
+      "name": "Kalam Continental Hotel",
+      "price_tier": "Mid",
+      "description": "3-star (rating 4.3), ~PKR 8500/night. Amenities: River View Rooms, Heaters, Attached Tiled Bath, On-site Dining Facility."
+    },
+    {
+      "name": "Walnut Heights Resort Kalam",
+      "price_tier": "High",
+      "description": "4-star (rating 4.7), ~PKR 22000/night. Amenities: Private Log Cabins, Lush Gardens, Fireplace Lounges, Dedicated Tour Guides, Wi-Fi Access."
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Kalam Restaurant",
+      "cuisine": "Pakistani",
+      "price_tier": "Low"
+    },
+    {
+      "name": "Malam Jabba Cafe",
+      "cuisine": "Fast Food",
+      "price_tier": "Mid"
+    },
+    {
+      "name": "Swat Valley Grill",
+      "cuisine": "BBQ",
+      "price_tier": "Mid"
+    }
+  ],
+  "essentials": [
+    "Warm clothing",
+    "Hiking boots",
+    "Sunscreen",
+    "Insect repellent",
+    "Water bottle",
+    "Fishing gear",
+    "Ski equipment (for winter)"
+  ],
+  "shopping": [
+    "Handcrafted wooden items",
+    "Pashmina shawls",
+    "Local honey",
+    "Traditional jewelry",
+    "Woven carpets"
+  ],
+  "hidden_gems": [
+    "Malam Jabba's lesser-known slopes",
+    "Ushu Valley's secluded trails",
+    "Local fishing spots along the Swat River",
+    "Scenic viewpoints around Mahodand Lake"
+  ],
+  "province": "Khyber Pakhtunkhwa",
+  "description": "Known for its roaring rivers, sweeping pine forests, and alpine lakes. Kalam serves as the upper valley hub, leading to glacial waters like Mahodand Lake and ski slopes at Malam Jabba.",
+  "off_season": "November to December (Dry, freezing cold periods with minimal foliage views)",
+  "weather_by_season": {
+    "summer": "12°C to 26°C, refreshing river breezes and perfect outdoor exploration climate",
+    "autumn": "2°C to 16°C, golden pine transitions and cool, crisp daytime air",
+    "winter": "-5°C to 8°C, heavy snowfall, ideal for winter recreational activities"
+  },
+  "entry_and_permit_information": "No specialized travel permits required for domestic or international tourists. Valid CNIC or original passport documentation must be presented at military security checkpoints along the Swat Expressway.",
+  "nearest_airport": "Saidu Sharif Airport (SDT)",
+  "local_transportation_options": [
+    "4x4 Willys Jeep",
+    "Local Taxi Sedan",
+    "Shared Flying Coach Vans"
+  ],
+  "recommended_duration_days": 4,
+  "tags": [
+    "rivers",
+    "valleys",
+    "snow-sports",
+    "pine-forests",
+    "waterfalls"
+  ]
+}

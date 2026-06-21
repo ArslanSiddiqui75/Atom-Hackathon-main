@@ -1,0 +1,112 @@
+{
+  "name": "Hunza Valley",
+  "type": [
+    "Mountains",
+    "Lake",
+    "Valley",
+    "Forest",
+    "Historical"
+  ],
+  "distance_from_reference": {
+    "distance_km": 487,
+    "drive_time": "~10 hours drive from Islamabad"
+  },
+  "coordinates": {
+    "lat": 36.3167,
+    "lon": 74.65
+  },
+  "best_time_to_visit": "May to September (Summer Blossom), October (Autumn Foliage)",
+  "budget_range": "Mid",
+  "key_locations": [
+    "Rakaposhi",
+    "Passu Cones",
+    "Attabad Lake",
+    "Altit Fort",
+    "Baltit Fort",
+    "Hussaini Suspension Bridge",
+    "Khunjerab Pass"
+  ],
+  "activities": [
+    "Altit and Baltit Fort tours",
+    "Attabad Lake boating",
+    "Passu Cones viewpoint photography",
+    "Hussaini Suspension Bridge crossing",
+    "Khunjerab Pass border road trip"
+  ],
+  "hotels": [
+    {
+      "name": "Backpackers Stories by Old Hunza Inn",
+      "price_tier": "Low",
+      "description": "2-star (rating 4.2), ~PKR 3800/night. Amenities: Shared Dorms, Hot Water, Free Wi-Fi, Rooftop Terrace."
+    },
+    {
+      "name": "The Rihla Hunza - Managed by Luxus",
+      "price_tier": "High",
+      "description": "5-star (rating 4.9), ~PKR 48000/night. Amenities: Lakefront Balcony, Central Heating, In-room Dining, High-speed Wi-Fi, Private Jet-Ski Access."
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Hunza Coffee Shop",
+      "cuisine": "Cafe",
+      "price_tier": "Low"
+    },
+    {
+      "name": "Karimabad Restaurant",
+      "cuisine": "Pakistani",
+      "price_tier": "Mid"
+    },
+    {
+      "name": "Hunza Viewpoint Restaurant",
+      "cuisine": "Continental",
+      "price_tier": "High"
+    }
+  ],
+  "essentials": [
+    "Warm clothing",
+    "Hiking boots",
+    "Sunscreen",
+    "Water bottle",
+    "Camera",
+    "First aid kit",
+    "Backpack"
+  ],
+  "shopping": [
+    "Handmade shawls",
+    "Local handicrafts",
+    "Dried fruits",
+    "Honey",
+    "Traditional jewelry"
+  ],
+  "hidden_gems": [
+    "Ganish Village",
+    "Husseini Suspension Bridge",
+    "Passu Glacier",
+    "Shisper Glacier",
+    "Gulmit Village"
+  ],
+  "province": "Gilgit-Baltistan",
+  "description": "A world-renowned alpine valley flanking the Karakoram Highway, famed for towering peaks like Rakaposhi and Passu Cones, medieval stone forts, and the neon-blue waters of Attabad Lake.",
+  "off_season": "December to February (Extreme winter freezing and snow closures)",
+  "weather_by_season": {
+    "summer": "15°C to 28°C, clear skies and excellent trail conditions",
+    "autumn": "5°C to 15°C, vibrant golden leaves with crisp nights",
+    "winter": "-10°C to 5°C, heavy snowfall at high altitudes"
+  },
+  "entry_and_permit_information": "No general entry fee. Passport registration at security checkpoints is mandatory for foreign nationals. Khunjerab Pass or restricted glacier pathways may require local police check-ins.",
+  "nearest_airport": "Gilgit Airport (GIL)",
+  "local_transportation_options": [
+    "4x4 Jeep",
+    "Shared Suzuki Van",
+    "Local Taxi",
+    "Rental Bikes"
+  ],
+  "recommended_duration_days": 5,
+  "tags": [
+    "mountains",
+    "lakes",
+    "culture",
+    "glaciers",
+    "safe-for-solo"
+  ]
+}

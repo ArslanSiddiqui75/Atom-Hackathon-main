@@ -1,0 +1,110 @@
+{
+  "name": "Naran Kaghan Valley",
+  "type": [
+    "Mountains",
+    "River",
+    "Lake",
+    "Valley",
+    "Forest"
+  ],
+  "distance_from_reference": {
+    "distance_km": 218,
+    "drive_time": "~4 hours drive from Islamabad"
+  },
+  "coordinates": {
+    "lat": 34.9085,
+    "lon": 73.6521
+  },
+  "best_time_to_visit": "June to August (Summer escapes)",
+  "budget_range": "Mid",
+  "key_locations": [
+    "Lake Saiful Muluk",
+    "Babusar Top",
+    "Kunhar River",
+    "Lulusar Lake",
+    "Ansoo Lake"
+  ],
+  "activities": [
+    "Lake Saiful Muluk legendary boat rides",
+    "Kunhar River rafting runs",
+    "Babusar Top panoramic photography",
+    "Lulusar Lake viewpoint stops",
+    "Ansoo Lake extreme horse trekking"
+  ],
+  "hotels": [
+    {
+      "name": "Hotel De Manchi Naran",
+      "price_tier": "Mid",
+      "description": "3-star (rating 4.1), ~PKR 11000/night. Amenities: Attached Tiled Bath, Generators for Backup Power, Hot Water Access, Family Diners."
+    },
+    {
+      "name": "Centurion Hotel Naran",
+      "price_tier": "High",
+      "description": "4-star (rating 4.5), ~PKR 26000/night. Amenities: Luxury Wooden Interiors, Central Heating Furnaces, Free Wi-Fi Connectivity, Panoramic Balconies."
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Pine View Hotel Restaurant",
+      "cuisine": "Pakistani",
+      "price_tier": "Mid"
+    },
+    {
+      "name": "Shangrila Resort Restaurant",
+      "cuisine": "Continental",
+      "price_tier": "High"
+    },
+    {
+      "name": "Naran Valley Cafe",
+      "cuisine": "Fast Food",
+      "price_tier": "Low"
+    }
+  ],
+  "essentials": [
+    "warm clothing",
+    "hiking boots",
+    "waterproof jacket",
+    "sunscreen",
+    "insect repellent",
+    "first aid kit",
+    "camera",
+    "backpack"
+  ],
+  "shopping": [
+    "handmade shawls",
+    "local handicrafts",
+    "traditional jewelry",
+    "dried fruits",
+    "mountain herbs"
+  ],
+  "hidden_gems": [
+    "Shounter Lake",
+    "Naran's hidden waterfalls",
+    "Kaghan Valley's lesser-known trekking routes",
+    "Bashigram Valley",
+    "Lalazar Valley"
+  ],
+  "province": "Khyber Pakhtunkhwa",
+  "description": "A very popular river valley destination featuring alpine lakes, rushing rivers, and high-altitude passes like Babusar Top, which connects travelers to the Karakoram Highway.",
+  "off_season": "November to April (Completely closed by massive winter avalanches and road freezes)",
+  "weather_by_season": {
+    "summer": "8°C to 22°C, refreshing mountain days with crisp, cold river basin breezes",
+    "autumn": "-2°C to 12°C, yellow alpine meadows with early seasonal frost layers",
+    "winter": "-15°C to 2°C, completely snowbound with temperatures remaining below freezing"
+  },
+  "entry_and_permit_information": "Free public access throughout the valley. The wildlife department collects a nominal entry fee at the gate of Saiful Muluk National Park.",
+  "nearest_airport": "Islamabad International Airport (ISB)",
+  "local_transportation_options": [
+    "4x4 Willys Jeep",
+    "Rental Sedans",
+    "Shared Mini-Coasters"
+  ],
+  "recommended_duration_days": 3,
+  "tags": [
+    "lakes",
+    "rivers",
+    "glaciers",
+    "high-traffic",
+    "waterfalls"
+  ]
+}

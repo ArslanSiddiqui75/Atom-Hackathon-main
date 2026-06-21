@@ -1,0 +1,91 @@
+{
+  "name": "Ormara Beach",
+  "type": [
+    "Beach"
+  ],
+  "distance_from_reference": {
+    "distance_km": 1868,
+    "drive_time": "~37 hours by road from Islamabad (flying recommended via Jinnah International Airport Karachi (KHI))"
+  },
+  "coordinates": {
+    "lat": 25.2086,
+    "lon": 64.6369
+  },
+  "best_time_to_visit": "October to February (Pleasant coastal winter winds)",
+  "budget_range": "Mid",
+  "key_locations": [
+    "Ormara Beach",
+    "Makran Coastal Highway"
+  ],
+  "activities": [
+    "Coastal highway road-tripping",
+    "Bioluminescent beach camping",
+    "Milky Way astrophotography",
+    "Deep sea swimming",
+    "Fresh catch seafood cooking"
+  ],
+  "hotels": [
+    {
+      "name": "Makran Wayfarer Camping Pods",
+      "price_tier": "Low",
+      "description": "2-star (rating 4.2), ~PKR 7000/night. Amenities: Glamping Eco-Tents, Shared Fresh Water Showers, Beachfront Seating Pit."
+    },
+    {
+      "name": "Ormara Beach Resort",
+      "price_tier": "Mid",
+      "description": "3-star (rating 4.0), ~PKR 16000/night. Amenities: Air Conditioned Oceanfront Cabanas, Private En-suite Toilets, Fresh Seafood Dining Room, Secure Compound Security."
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Sea Breeze",
+      "cuisine": "Seafood",
+      "price_tier": "Mid"
+    },
+    {
+      "name": "Coastal Delights",
+      "cuisine": "Pakistani",
+      "price_tier": "Low"
+    }
+  ],
+  "essentials": [
+    "Sunscreen",
+    "Beach towels",
+    "Camping gear",
+    "Swimwear",
+    "Camera for astrophotography",
+    "Light jacket for cooler evenings"
+  ],
+  "shopping": [
+    "Local handicrafts",
+    "Sea salt",
+    "Traditional Balochi jewelry"
+  ],
+  "hidden_gems": [
+    "Bioluminescent cove",
+    "Secluded rocky outcrops",
+    "Local fishing villages"
+  ],
+  "province": "Balochistan",
+  "description": "An untouched naval coastal town along the Makran Coastal Highway. Features dramatic, raw golden mountain ridges cascading directly into the pristine, bioluminescent waves of the Arabian Sea.",
+  "off_season": "May to August (Intense maritime humidity and harsh coastal sun temperatures)",
+  "weather_by_season": {
+    "summer": "26°C to 36°C, high ocean humidity with heavy, warm tropical sea breezes",
+    "autumn": "20°C to 30°C, clear night conditions with cool, shifting ocean drafts",
+    "winter": "14°C to 25°C, mild, excellent conditions for beachside camping and clear stargazing"
+  },
+  "entry_and_permit_information": "Strict security registration at zero-point highway checkpoints. Foreign travelers require a pre-approved No Objection Certificate (NOC) issued by the Ministry of Interior to travel along this section of the Balochistan coast.",
+  "nearest_airport": "Jinnah International Airport Karachi (KHI)",
+  "local_transportation_options": [
+    "Private 4x4 Offroader",
+    "Intercity Coastal Coaster Buses"
+  ],
+  "recommended_duration_days": 2,
+  "tags": [
+    "coastal",
+    "pristine-beach",
+    "road-trip",
+    "remote",
+    "stargazing"
+  ]
+}

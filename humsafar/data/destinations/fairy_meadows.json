@@ -1,0 +1,93 @@
+{
+  "name": "Fairy Meadows",
+  "type": [
+    "Mountains",
+    "Forest"
+  ],
+  "distance_from_reference": {
+    "distance_km": 350,
+    "drive_time": "~7 hours drive from Islamabad"
+  },
+  "coordinates": {
+    "lat": 35.385,
+    "lon": 74.5824
+  },
+  "best_time_to_visit": "June to August",
+  "budget_range": "Low",
+  "key_locations": [
+    "Fairy Meadows",
+    "Nanga Parbat Base Camp",
+    "Raikot Cliff"
+  ],
+  "activities": [
+    "Raikot cliff-jeep trail tracking",
+    "Nanga Parbat Base Camp trekking",
+    "Alpine wilderness camping",
+    "Astrophotography and bonfires"
+  ],
+  "hotels": [
+    {
+      "name": "Fairy Meadows Backpackers Campsite",
+      "price_tier": "Low",
+      "description": "1-star (rating 4.1), ~PKR 4000/night. Amenities: Canvas Tents, Sleeping Bags, Shared Pit Toilets, Central Bonfire Ring."
+    },
+    {
+      "name": "Greenway Alpine Wooden Pods",
+      "price_tier": "Mid",
+      "description": "3-star (rating 4.5), ~PKR 14000/night. Amenities: Insulated Wood Cabins, Private Attached Bath, Wood Stove Heater, Hot Water Buckets."
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Fairy Meadows Restaurant",
+      "cuisine": "Pakistani",
+      "price_tier": "Mid"
+    },
+    {
+      "name": "Meadows Cafe",
+      "cuisine": "Local",
+      "price_tier": "Low"
+    }
+  ],
+  "essentials": [
+    "Hiking boots",
+    "Warm clothing",
+    "Camping gear",
+    "Stargazing equipment",
+    "First aid kit",
+    "Water purification tablets"
+  ],
+  "shopping": [
+    "Handmade woolen shawls",
+    "Local handicrafts",
+    "Traditional jewelry"
+  ],
+  "hidden_gems": [
+    "Ratti Gali Lake",
+    "Nanga Parbat Viewpoint",
+    "Local shepherd's huts"
+  ],
+  "province": "Gilgit-Baltistan",
+  "description": "Lush alpine meadows offering an unparalleled, up-close view of Nanga Parbat's massive North Face. Reached via a thrilling, narrow cliff-side jeep track followed by a pine forest hike.",
+  "off_season": "October to April (Inaccessible due to heavy snow blocks on the jeep tracks)",
+  "weather_by_season": {
+    "summer": "5°C to 18°C, comfortable for hiking with freezing night temperatures",
+    "autumn": "-5°C to 10°C, extreme wind chill with early snow dustings",
+    "winter": "-20°C to -2°C, completely buried under deep winter snow pack"
+  },
+  "entry_and_permit_information": "Registration required at Raikot Bridge checkpoint. Local community ecosystem maintenance fee collected per trekker. Foreign nationals must check current security travel mandates and hire registered local mountain guides.",
+  "nearest_airport": "Gilgit Airport (GIL)",
+  "local_transportation_options": [
+    "Local 4x4 Mountain Jeep",
+    "Hiking on Foot",
+    "Mules/Horses"
+  ],
+  "recommended_duration_days": 3,
+  "tags": [
+    "meadows",
+    "mountains",
+    "extreme-adventure",
+    "cliffs",
+    "stargazing"
+  ]
+}

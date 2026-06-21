@@ -1,0 +1,97 @@
+{
+  "name": "Kumrat Valley",
+  "type": [
+    "Mountains",
+    "River",
+    "Valley",
+    "Forest"
+  ],
+  "distance_from_reference": {
+    "distance_km": 327,
+    "drive_time": "~7 hours drive from Islamabad"
+  },
+  "coordinates": {
+    "lat": 35.5342,
+    "lon": 72.2217
+  },
+  "best_time_to_visit": "June to September",
+  "budget_range": "Low",
+  "key_locations": [
+    "Kumrat Valley",
+    "Jahaz Banda Meadows",
+    "Katora Lake",
+    "Panjkora River"
+  ],
+  "activities": [
+    "Dense forest wilderness camping",
+    "Jahaz Banda Meadows trekking",
+    "Katora Lake glacial hiking",
+    "Panjkora River trout fishing",
+    "Waterfall tracking runs"
+  ],
+  "hotels": [
+    {
+      "name": "Kumrat Forest Riverside Glamping Tents",
+      "price_tier": "Low",
+      "description": "1-star (rating 3.9), ~PKR 4500/night. Amenities: Riverside Platform Tents, Shared Turkish Toilets, Firewood Supply."
+    },
+    {
+      "name": "Jahaz Banda Alpine Resort",
+      "price_tier": "Low",
+      "description": "2-star (rating 4.2), ~PKR 11000/night. Amenities: Basic Wood Paneled Rooms, Attached Hot Showers, Traditional Dining Hall, Local Porters Available."
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Kumrat Valley Cafe",
+      "cuisine": "Pakistani",
+      "price_tier": "Low"
+    },
+    {
+      "name": "Panjkora River View Restaurant",
+      "cuisine": "Continental",
+      "price_tier": "Mid"
+    }
+  ],
+  "essentials": [
+    "Trekking boots",
+    "Warm clothing",
+    "Camping gear",
+    "Fishing rod",
+    "Waterproof jacket",
+    "First aid kit"
+  ],
+  "shopping": [
+    "Handcrafted wooden items",
+    "Local honey",
+    "Traditional shawls",
+    "Herbal teas"
+  ],
+  "hidden_gems": [
+    "Hidden Waterfalls",
+    "Remote fishing spots along the Panjkora River",
+    "Scenic viewpoints in Jahaz Banda"
+  ],
+  "province": "Khyber Pakhtunkhwa",
+  "description": "An unspoiled, rustic alpine sanctuary defined by dense towering Deodar forests, the churning emerald waters of the Panjkora River, and massive hidden waterfalls blanketed in thick mountain fog.",
+  "off_season": "November to April (Inaccessible due to heavy snow and lack of winter hotel infrastructure)",
+  "weather_by_season": {
+    "summer": "10°C to 24°C, foggy forest conditions with crisp river drafts",
+    "autumn": "0°C to 14°C, sharp morning frosts and dropping river levels",
+    "winter": "-12°C to 4°C, heavy forest freeze with deep snow blockades"
+  },
+  "entry_and_permit_information": "Mandatory identity check-in logging at Thal security checkpost. Foreign tourists must register travel itineraries with the regional tourist officer before tracking into upper valley zones.",
+  "nearest_airport": "Peshawar International Airport (PEW)",
+  "local_transportation_options": [
+    "4x4 Off-road Jeep",
+    "Local High-Clearance Pickups"
+  ],
+  "recommended_duration_days": 4,
+  "tags": [
+    "forest",
+    "rivers",
+    "waterfalls",
+    "off-roading",
+    "unexplored"
+  ]
+}

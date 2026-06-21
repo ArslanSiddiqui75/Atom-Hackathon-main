@@ -1,0 +1,106 @@
+{
+  "name": "Chitral & Kalash Valley",
+  "type": [
+    "Mountains",
+    "Valley",
+    "Historical"
+  ],
+  "distance_from_reference": {
+    "distance_km": 400,
+    "drive_time": "~8 hours drive from Islamabad"
+  },
+  "coordinates": {
+    "lat": 35.8511,
+    "lon": 71.7864
+  },
+  "best_time_to_visit": "May to August (Chilam Joshi and Uchal Festivals)",
+  "budget_range": "Low",
+  "key_locations": [
+    "Kalash Valleys",
+    "Bumburet",
+    "Rumbur",
+    "Birir",
+    "Chitral Fort",
+    "Shahi Mosque",
+    "Garam Chashma"
+  ],
+  "activities": [
+    "Kalash cultural dance festival logging",
+    "Chitral Fort historical touring",
+    "Shahi Mosque architectural viewing",
+    "Garam Chashma natural hot spring bathing",
+    "Handmade woolen pakol hat shopping"
+  ],
+  "hotels": [
+    {
+      "name": "Kalash Homestay Bumburet",
+      "price_tier": "Low",
+      "description": "1-star (rating 4.3), ~PKR 4000/night. Amenities: Traditional Carpet Sitting Rooms, Home-cooked Kalash Platters, Shared Western Bathroom."
+    },
+    {
+      "name": "Chitral Serena Hotel",
+      "price_tier": "High",
+      "description": "4-star (rating 4.8), ~PKR 34000/night. Amenities: Hindu Kush Mountain Lawn Views, Air Conditioning & Heaters, Airport Pickup Vans, High-speed Internet Access."
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Khalid's Restaurant",
+      "cuisine": "Pakistani",
+      "price_tier": "Low"
+    },
+    {
+      "name": "Chitral Inn",
+      "cuisine": "Continental",
+      "price_tier": "Mid"
+    },
+    {
+      "name": "Kalash Valley Cafe",
+      "cuisine": "Local",
+      "price_tier": "Low"
+    }
+  ],
+  "essentials": [
+    "Warm clothing",
+    "Hiking boots",
+    "Sunscreen",
+    "Insect repellent",
+    "Water bottle",
+    "Camera",
+    "First aid kit"
+  ],
+  "shopping": [
+    "Handmade woolen pakol hats",
+    "Kalash jewelry",
+    "Traditional textiles",
+    "Local handicrafts"
+  ],
+  "hidden_gems": [
+    "Bumburet Waterfall",
+    "Rumbur Valley hiking trails",
+    "Birir village cultural sites",
+    "Local Kalash festivals not widely advertised"
+  ],
+  "province": "Khyber Pakhtunkhwa",
+  "description": "Tucked away in the Hindu Kush range under Tirich Mir. Famous for the unique Kalash valleys (Bumburet, Rumbur, Birir), where the indigenous Kalash people maintain polytheistic traditions, colorful festivals, and distinct attire.",
+  "off_season": "December to March (Severe mountain isolation due to Lowari Top pass freezing conditions)",
+  "weather_by_season": {
+    "summer": "14°C to 32°C, dry mountain air with bright, hot sun rays",
+    "autumn": "4°C to 18°C, walnut harvesting season with chilly evening winds",
+    "winter": "-8°C to 8°C, heavy snow layers on valley floors with icy river beds"
+  },
+  "entry_and_permit_information": "The Kalash Development Authority collects a local community preservation tax from incoming tourists at the valley entry post. Foreign tourists must check in at the Chitral Police Headquarters to coordinate required safety escorts.",
+  "nearest_airport": "Chitral Airport (DEC)",
+  "local_transportation_options": [
+    "Narrow-Body 4x4 Jeeps",
+    "Local Shared Vans"
+  ],
+  "recommended_duration_days": 4,
+  "tags": [
+    "indigenous-culture",
+    "festivals",
+    "mountains",
+    "anthropology",
+    "remote"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "name": "Lahore Walled City",
+  "type": [
+    "Historical"
+  ],
+  "distance_from_reference": {
+    "distance_km": 393,
+    "drive_time": "~8 hours drive from Islamabad"
+  },
+  "coordinates": {
+    "lat": 31.582,
+    "lon": 74.3134
+  },
+  "best_time_to_visit": "October to March (Mild, comfortable winter season)",
+  "budget_range": "Low",
+  "key_locations": [
+    "Badshahi Mosque",
+    "Lahore Fort",
+    "Shahi Hammam",
+    "Minar-e-Pakistan",
+    "Wazir Khan Mosque",
+    "Shalimar Gardens"
+  ],
+  "activities": [
+    "Mughal architecture walking tours",
+    "Food Street food-crawl runs",
+    "Shahi Hammam subterranean exploration",
+    "Street lifestyle photography",
+    "Traditional cloth bazaar shopping"
+  ],
+  "hotels": [
+    {
+      "name": "Lahore Backpackers Hostel",
+      "price_tier": "Low",
+      "description": "1-star (rating 4.0), ~PKR 3000/night. Amenities: Air-conditioned Dorm Beds, Free Wi-Fi, Shared Locker Storage, Common Room."
+    },
+    {
+      "name": "The Luxus Grand Lahore",
+      "price_tier": "High",
+      "description": "4-star (rating 4.6), ~PKR 25000/night. Amenities: Indoor Pool, Fitness Center, Buffet Breakfast, Centrally Air Conditioned, Executive Lounges."
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Cuckoo's Den",
+      "cuisine": "Pakistani",
+      "price_tier": "Mid"
+    },
+    {
+      "name": "Phajja Siri Paye",
+      "cuisine": "Street Food",
+      "price_tier": "Low"
+    },
+    {
+      "name": "Bukhara",
+      "cuisine": "Barbecue",
+      "price_tier": "High"
+    },
+    {
+      "name": "Sadiq Halwa",
+      "cuisine": "Desserts",
+      "price_tier": "Low"
+    }
+  ],
+  "essentials": [
+    "comfortable walking shoes",
+    "light jacket for mild weather",
+    "sunscreen",
+    "water bottle",
+    "camera for photography",
+    "cash for street food and bazaars"
+  ],
+  "shopping": [
+    "traditional hand-embroidered fabrics",
+    "spices and herbs",
+    "handcrafted pottery",
+    "vintage wooden carvings",
+    "local jewelry"
+  ],
+  "hidden_gems": [
+    "Mochi Gate",
+    "Shahi Hammam rooftop view",
+    "Sunehri Masjid",
+    "Haveli Barood Khana",
+    "Gali Surjan Singh"
+  ],
+  "province": "Punjab",
+  "description": "The ancient, historic urban core of Lahore, densely packed with majestic Mughal monuments, active traditional spice bazaars, beautifully carved old wooden havelis, and street food corridors.",
+  "off_season": "May to August (Intense monsoon humidity and scorching summer heat exceeding 40°C)",
+  "weather_by_season": {
+    "summer": "28°C to 44°C, hot, humid, and subject to sudden heavy monsoon downpours",
+    "autumn": "18°C to 32°C, clear skies and pleasant evening street walking conditions",
+    "winter": "7°C to 22°C, cool temperatures with dense morning fog"
+  },
+  "entry_and_permit_information": "Main historic bazaar corridors are free. Ticketing stations are situated at Lahore Fort, Badshahi Mosque museum vaults, and Shahi Hammam, with distinct structural price scales for local vs. foreign visitors.",
+  "nearest_airport": "Allama Iqbal International Airport (LHE)",
+  "local_transportation_options": [
+    "Auto Rickshaw",
+    "Chingchi Rickshaw",
+    "Metro Bus System",
+    "App-Based Ride Hailing"
+  ],
+  "recommended_duration_days": 2,
+  "tags": [
+    "history",
+    "mughal",
+    "architecture",
+    "foodie-paradise",
+    "urban"
+  ]
+}

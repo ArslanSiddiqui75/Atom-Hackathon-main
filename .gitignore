@@ -1,0 +1,43 @@
+# Secrets / environment
+.env
+*.env
+.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+.venv*/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Vector store / build artifacts
+chroma_db/
+humsafar/chroma_db_local/
+humsafar/chroma_db_openai/
+tmp/
+
+# Documents & Presentations
+*.docx
+Humsafar_Build_Prompts.md
+
+# Custom packages
+wheels/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Local tooling
+.claude/
+
+# Logs
+*.log

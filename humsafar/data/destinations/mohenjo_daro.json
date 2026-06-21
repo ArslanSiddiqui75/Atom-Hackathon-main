@@ -1,0 +1,93 @@
+{
+  "name": "Mohenjo-daro",
+  "type": [
+    "Historical"
+  ],
+  "distance_from_reference": {
+    "distance_km": 1274,
+    "drive_time": "~25 hours by road from Islamabad (flying recommended via Sukkur Airport (SKZ))"
+  },
+  "coordinates": {
+    "lat": 27.3292,
+    "lon": 68.1383
+  },
+  "best_time_to_visit": "November to February (Cool desert winter days)",
+  "budget_range": "Low",
+  "key_locations": [
+    "Mohenjo-daro",
+    "Indus Museum",
+    "Great Bath",
+    "Buddhist Stupa"
+  ],
+  "activities": [
+    "Ancient ruins archaeological walks",
+    "Indus Museum educational tours",
+    "Buddhist Stupa historical photography",
+    "Local terracotta pottery shopping"
+  ],
+  "hotels": [
+    {
+      "name": "Sambara Inn Hotel Larkana",
+      "price_tier": "Mid",
+      "description": "3-star (rating 4.1), ~PKR 9000/night. Amenities: Air Conditioned Rooms, Swimming Pool, Complimentary Wi-Fi, In-house Dining Menu."
+    },
+    {
+      "name": "Mohenjo-daro Archaeology Rest House",
+      "price_tier": "Low",
+      "description": "2-star (rating 3.8), ~PKR 5000/night. Amenities: Basic Executive Boarding Rooms, Fan and AC cooling, Traditional Meals on Order."
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Indus Delight",
+      "cuisine": "Pakistani",
+      "price_tier": "Mid"
+    },
+    {
+      "name": "Mohenjo Daro Cafe",
+      "cuisine": "Continental",
+      "price_tier": "Low"
+    }
+  ],
+  "essentials": [
+    "Comfortable walking shoes",
+    "Sunscreen",
+    "Hat or cap",
+    "Water bottle",
+    "Camera",
+    "Light jacket for cooler evenings"
+  ],
+  "shopping": [
+    "Terracotta pottery",
+    "Local handicrafts",
+    "Traditional textiles"
+  ],
+  "hidden_gems": [
+    "Nearby ancient burial sites",
+    "Local artisan workshops",
+    "Scenic viewpoints along the Indus River"
+  ],
+  "province": "Sindh",
+  "description": "An archeological treasure representing the pinnacle of urban planning from the ancient Bronze Age Indus Valley Civilization, featuring grid-streets, complex brick drainage networks, and a historic Great Bath.",
+  "off_season": "May to August (Extreme desert heatwaves often surpassing 48°C)",
+  "weather_by_season": {
+    "summer": "32°C to 50°C, extreme dry heat with intense midday sun indexes",
+    "autumn": "22°C to 36°C, warm, dry days with clear sky transitions",
+    "winter": "10°C to 26°C, mild, pleasant weather ideal for walking through ruins"
+  },
+  "entry_and_permit_information": "Site entry ticket required at the main gate. The archaeology department collects separate tokens for access to the indoor museum exhibits and professional video camera equipment authorization.",
+  "nearest_airport": "Sukkur Airport (SKZ)",
+  "local_transportation_options": [
+    "Auto Rickshaw",
+    "Qingqi Rickshaw",
+    "Private Taxi Car"
+  ],
+  "recommended_duration_days": 1,
+  "tags": [
+    "ancient-history",
+    "unesco",
+    "civilization",
+    "ruins",
+    "education"
+  ]
+}

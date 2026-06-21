@@ -1,0 +1,108 @@
+{
+  "name": "Murree & Galyat",
+  "type": [
+    "Mountains",
+    "Forest"
+  ],
+  "distance_from_reference": {
+    "distance_km": 58,
+    "drive_time": "~1 hours drive from Islamabad"
+  },
+  "coordinates": {
+    "lat": 33.907,
+    "lon": 73.3943
+  },
+  "best_time_to_visit": "June to August (Summer relief crowds), December to January (Snowfall excursions)",
+  "budget_range": "Mid",
+  "key_locations": [
+    "Mall Road",
+    "Patriata",
+    "Mushkpuri Peak",
+    "Nathia Gali",
+    "Ayubia National Park"
+  ],
+  "activities": [
+    "Mall Road street-food walking",
+    "Patriata chairlift forest glides",
+    "Mushkpuri Peak pine hiking",
+    "Nathia Gali colonial church walks",
+    "Ayubia National Park forest pipeline trails"
+  ],
+  "hotels": [
+    {
+      "name": "Lockwood Hotel Murree",
+      "price_tier": "Mid",
+      "description": "3-star (rating 4.0), ~PKR 12000/night. Amenities: Colonial Era Architecture, Working Fireplaces, Lush Front Lawns, Attached Showers."
+    },
+    {
+      "name": "PC Bhurban Hotel & Resort",
+      "price_tier": "High",
+      "description": "5-star (rating 4.7), ~PKR 42000/night. Amenities: Championship Golf Course, Temperature Controlled Pool & Spa, Multiple Fine-Diners, High Security Gates, Private Mountain View Terraces."
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Al-Maida Restaurant",
+      "cuisine": "Pakistani",
+      "price_tier": "Mid"
+    },
+    {
+      "name": "The Monal",
+      "cuisine": "Continental",
+      "price_tier": "High"
+    },
+    {
+      "name": "KFC Murree",
+      "cuisine": "Fast Food",
+      "price_tier": "Low"
+    },
+    {
+      "name": "Pindi Point Restaurant",
+      "cuisine": "Local",
+      "price_tier": "Mid"
+    }
+  ],
+  "essentials": [
+    "Warm clothing",
+    "Hiking boots",
+    "Rain jacket",
+    "Sunscreen",
+    "Water bottle",
+    "Camera"
+  ],
+  "shopping": [
+    "Handcrafted wooden souvenirs",
+    "Pashmina shawls",
+    "Local honey",
+    "Traditional Pakistani handicrafts"
+  ],
+  "hidden_gems": [
+    "Dunga Gali",
+    "Mukshpuri Viewpoint",
+    "Ghora Gali",
+    "Ayubia National Park's lesser-known trails"
+  ],
+  "province": "Punjab",
+  "description": "The most popular colonial-era hill station network in Pakistan. Features lush pine-covered ridges, bustling tourist avenues along Mall Road, and cooler mountain air just a short drive from Islamabad.",
+  "off_season": "September to November (Quiet autumn transitions, minimal tourist crowds)",
+  "weather_by_season": {
+    "summer": "14°C to 26°C, refreshing weather with sudden cool mountain fog banks",
+    "autumn": "6°C to 16°C, dry pine air with crisp evening temperatures",
+    "winter": "-4°C to 10°C, high-density snowfall with frequent traffic gridlocks"
+  },
+  "entry_and_permit_information": "Standard highway toll taxes are collected on the Murree Expressway. No specific security permits are required. During heavy winter storms, local traffic authorities may restrict entry to manage congestion.",
+  "nearest_airport": "Islamabad International Airport (ISB)",
+  "local_transportation_options": [
+    "Local Taxis",
+    "Shared Carry Vans",
+    "Chairlifts / Cable Cars"
+  ],
+  "recommended_duration_days": 2,
+  "tags": [
+    "hill-station",
+    "pine-forests",
+    "accessible",
+    "colonial-history",
+    "high-density"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "name": "Gwadar Port & Hammerhead Beach",
+  "type": [
+    "Beach"
+  ],
+  "distance_from_reference": {
+    "distance_km": 2113,
+    "drive_time": "~42 hours by road from Islamabad (flying recommended via Gwadar International Airport (GWD))"
+  },
+  "coordinates": {
+    "lat": 25.1264,
+    "lon": 62.3224
+  },
+  "best_time_to_visit": "November to February (Mild coastal winter breezes)",
+  "budget_range": "High",
+  "key_locations": [
+    "Gwadar Port",
+    "Hammerhead Beach",
+    "Koh-e-Batil",
+    "Marine Drive"
+  ],
+  "activities": [
+    "Koh-e-Batil cliff stair-trekking",
+    "Hammerhead Beach sunset cruises",
+    "Marine Drive beachfront drives",
+    "Gwadar Port infrastructure viewing",
+    "Traditional fish market touring"
+  ],
+  "hotels": [
+    {
+      "name": "Gwadar Business Hotel",
+      "price_tier": "Mid",
+      "description": "3-star (rating 4.1), ~PKR 14000/night. Amenities: Air Conditioned Units, Free Wi-Fi Access, Business Center Desk, Attached Hot Showers."
+    },
+    {
+      "name": "Zaver Pearl Continental Hotel Gwadar",
+      "price_tier": "High",
+      "description": "5-star (rating 4.6), ~PKR 45000/night. Amenities: Clifftop Oceanfront Panorama, Shuttle Van Fleets, Fine Dining Seafood Bistros, High-tier Security Gates, Fitness Gym Complex."
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Sea View Restaurant",
+      "cuisine": "Seafood",
+      "price_tier": "Mid"
+    },
+    {
+      "name": "Balochistan Grill",
+      "cuisine": "Barbecue",
+      "price_tier": "Low"
+    },
+    {
+      "name": "Sunset Café",
+      "cuisine": "International",
+      "price_tier": "High"
+    }
+  ],
+  "essentials": [
+    "Sunscreen",
+    "Hiking shoes",
+    "Lightweight clothing",
+    "Swimwear",
+    "Hat",
+    "Water bottle"
+  ],
+  "shopping": [
+    "Local handicrafts",
+    "Traditional Balochi rugs",
+    "Seafood",
+    "Shell jewelry"
+  ],
+  "hidden_gems": [
+    "The Old Gwadar Lighthouse",
+    "Caves of Koh-e-Batil",
+    "Local fishing villages"
+  ],
+  "province": "Balochistan",
+  "description": "A rapidly developing deep-sea port city situated on a unique hammerhead peninsula. It features dramatic desert cliffs alongside modern maritime structures, pristine beaches, and stunning ocean sunset vistas.",
+  "off_season": "May to August (Intense tropical maritime sun and humidity)",
+  "weather_by_season": {
+    "summer": "28°C to 38°C, hot, humid days with strong oceanic airflows",
+    "autumn": "22°C to 32°C, warm, clear weather suitable for beach exploration",
+    "winter": "15°C to 26°C, comfortable coastal winter days with refreshing ocean drafts"
+  },
+  "entry_and_permit_information": "Requires security verification at highway checkposts. Foreign nationals must obtain a pre-approved No Objection Certificate (NOC) from the Ministry of Interior before traveling to the port development zones.",
+  "nearest_airport": "Gwadar International Airport (GWD)",
+  "local_transportation_options": [
+    "Auto Rickshaw",
+    "Port City Taxis",
+    "Private Rental Sedans"
+  ],
+  "recommended_duration_days": 2,
+  "tags": [
+    "port-city",
+    "beaches",
+    "cliffs",
+    "modern-development",
+    "coastal"
+  ]
+}

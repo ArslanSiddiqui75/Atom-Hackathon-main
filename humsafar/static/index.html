@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Humsafar (ہمسفر) — AI Pakistan Tourism Assistant</title>
+  <meta name="description" content="Tell us what you love — mountains, lakes, history, the coast — and Humsafar finds the right destinations and builds a complete, realistic itinerary for you.">
+  <link rel="stylesheet" href="/static/style.css?v=7">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
+</head>
+<body>
+
+<!-- ================================================================
+     SCREEN 1 — HERO + SEARCH
+     ================================================================ -->
+<section id="hero">
+  <div class="hero-bg"></div>
+
+  <nav>
+    <a href="/" class="nav-brand">
+      <div class="brand-mark">
+        <!-- compass icon -->
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="9"/>
+          <polygon points="15.5 8.5 13 13 8.5 15.5 11 11"/>
+        </svg>
+      </div>
+      <span class="brand-text">Humsafar</span>
+      <span class="brand-urdu">(ہمسفر)</span>
+    </a>
+    <div class="nav-pill">AI Pakistan Tourism</div>
+  </nav>
+
+  <div class="hero-content">
+    <div class="hero-kicker">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="9"/><polygon points="15.5 8.5 13 13 8.5 15.5 11 11"/></svg>
+      Discover Pakistan
+    </div>
+    <h1 class="hero-title">Your Next Trip,<br><span>Planned in Minutes</span></h1>
+    <p class="hero-subtitle">
+      Tell us what you love — mountains, lakes, history, the coast — and Humsafar finds the right destinations and builds a complete, realistic itinerary for you.
+    </p>
+
+    <!-- SEARCH FORM CARD -->
+    <div class="search-card">
+
+      <!-- Interests -->
+      <div class="form-label">What are you in the mood for?</div>
+      <div class="chips-group">
+        <button class="chip" data-value="mountains">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="m8 4 4 8 3-3 5 11H4z"/></svg>
+          Mountains
+        </button>
+        <button class="chip" data-value="rivers">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12c1.5-2 3-3 5-3s3.5 2 5 2 3.5-2 5-2 3.5 1 4 3"/><path d="M2 18c1.5-2 3-3 5-3s3.5 2 5 2 3.5-2 5-2 3.5 1 4 3"/><path d="M2 6c1.5-2 3-3 5-3s3.5 2 5 2 3.5-2 5-2 3.5 1 4 3"/></svg>
+          Rivers
+        </button>
+        <button class="chip" data-value="forest">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 14c.76-1.39 1-2.83 1-4a6 6 0 1 0-12 0c0 1.17.23 2.61 1 4"/><path d="M9 21h6"/><path d="M12 14v7"/></svg>
+          Forest
+        </button>
+        <button class="chip" data-value="beach">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.5 7.5s1.5 1.5 2 3.5"/><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2c1.3 0 1.9.5 2.5 1"/><path d="M4 7.5S7 2 12 2s8 5.5 8 5.5"/><path d="M12 2v10"/></svg>
+          Beach
+        </button>
+        <button class="chip" data-value="historical">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 22V12l8-8 8 8v10"/><path d="M10 22V16h4v6"/><path d="M2 22h20"/></svg>
+          Historical
+        </button>
+        <button class="chip" data-value="adventure">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+          Adventure
+        </button>
+      </div>
+
+      <!-- Budget + Distance -->
+      <div class="form-grid">
+        <div class="form-group">
+          <div class="form-label">Your budget (PKR)</div>
+          <input type="number" id="budget-input" value="30000" min="0" placeholder="e.g. 30000">
+        </div>
+        <div class="form-group">
+          <div class="form-label">Distance from Islamabad</div>
+          <div class="slider-wrap">
+            <input type="range" id="radius-slider" min="10" max="2300" step="10" value="350">
+            <div class="slider-value"><span id="radius-label">350 km</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trip length -->
+      <div class="form-label">Trip length</div>
+      <div class="trip-row">
+        <input type="number" id="trip-value" value="3" min="1" max="30" style="width:110px">
+        <div class="unit-toggle">
+          <button class="unit-btn" data-unit="hours">hours</button>
+          <button class="unit-btn active" data-unit="days">days</button>
+        </div>
+      </div>
+
+      <button class="btn-primary" id="find-btn">
+        Find Destinations
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>
+      </button>
+
+      <!-- Status -->
+      <div id="status-bar"></div>
+    </div><!-- /search-card -->
+
+  </div><!-- /hero-content -->
+</section>
+
+
+<!-- ================================================================
+     SCREEN 2 — DESTINATION SHORTLIST
+     ================================================================ -->
+<section id="shortlist-screen" class="hidden">
+  <div class="container">
+    <div class="section-header">
+      <h2>Choose Your Destination</h2>
+      <p id="shortlist-count"></p>
+    </div>
+
+    <div class="cards-grid" id="cards-grid"></div>
+
+    <div class="shortlist-actions">
+      <button class="btn-secondary" id="back-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m15 18-6-6 6-6"/></svg>
+        Change Search
+      </button>
+      <button class="btn-primary" id="plan-btn" style="width:auto; padding:16px 40px;">
+        Plan My Trip
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m9 18 6-6-6-6"/></svg>
+      </button>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================================================================
+     SCREEN 3 — TRIP PLAN
+     ================================================================ -->
+<section id="plan-screen" class="hidden">
+  <div class="container">
+
+    <!-- Header -->
+    <div class="plan-header">
+      <h1 id="plan-destination-name">Your Trip</h1>
+      <p>Here's your personalised Pakistan itinerary</p>
+    </div>
+
+    <!-- Progress steps -->
+    <div class="steps-bar">
+      <div class="step active" id="step-1">
+        <div class="step-num">1</div>
+        <div class="step-label">Classify</div>
+      </div>
+      <div class="step-connector"></div>
+      <div class="step" id="step-2">
+        <div class="step-num">2</div>
+        <div class="step-label">Generate</div>
+      </div>
+      <div class="step-connector"></div>
+      <div class="step" id="step-3">
+        <div class="step-num">3</div>
+        <div class="step-label">Assemble</div>
+      </div>
+    </div>
+
+    <!-- Status strip (shown during loading) -->
+    <div id="plan-status">
+      <div style="display:flex;align-items:center;gap:12px;">
+        <div class="spinner"></div>
+        <span id="plan-status-text">Preparing your trip plan...</span>
+      </div>
+    </div>
+
+    <!-- Plan body (shown after loading) -->
+    <div id="plan-body">
+
+      <!-- Photo highlights -->
+      <div id="highlights-wrap" class="hidden">
+        <div class="highlights-title">Highlights</div>
+        <div class="highlights-grid" id="highlights-grid"></div>
+      </div>
+
+      <!-- Structured sections -->
+      <div class="plan-sections" id="plan-sections"></div>
+
+    </div><!-- /plan-body -->
+
+    <!-- Back button -->
+    <div class="plan-back-row">
+      <button class="btn-secondary hidden" id="plan-back-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m15 18-6-6 6-6"/></svg>
+        Plan Another Trip
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="/static/app.js?v=7"></script>
+</body>
+</html>

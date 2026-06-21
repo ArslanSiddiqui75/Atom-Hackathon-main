@@ -1,0 +1,94 @@
+{
+  "name": "Hingol National Park",
+  "type": [
+    "Beach",
+    "River",
+    "Forest"
+  ],
+  "distance_from_reference": {
+    "distance_km": 1744,
+    "drive_time": "~35 hours by road from Islamabad (flying recommended via Jinnah International Airport Karachi (KHI))"
+  },
+  "coordinates": {
+    "lat": 25.5233,
+    "lon": 65.5204
+  },
+  "best_time_to_visit": "October to February (Cooler weather for desert hiking)",
+  "budget_range": "Low",
+  "key_locations": [
+    "Princess of Hope",
+    "Hingol River",
+    "Hinglaj Mata Cave Temple",
+    "Mud Volcano Ridge"
+  ],
+  "activities": [
+    "Princess of Hope rock formation hiking",
+    "Active mud volcano ridge scaling",
+    "Hingol River marsh alligator tracking",
+    "Hinglaj Mata cave temple cultural visits"
+  ],
+  "hotels": [
+    {
+      "name": "Agoda Eco-Resort Kund Malir",
+      "price_tier": "Low",
+      "description": "2-star (rating 3.8), ~PKR 8000/night. Amenities: Basic Desert Cabins, Shared Fresh Water Outlets, Local Dining Lounge."
+    },
+    {
+      "name": "Hingol Eco Desert Camping Site",
+      "price_tier": "Low",
+      "description": "1-star (rating 4.2), ~PKR 4000/night. Amenities: Desert Dome Tents, Sleeping Foam Pads, Guided Park Ranger Escort."
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Desert Dine",
+      "cuisine": "Pakistani",
+      "price_tier": "Mid"
+    },
+    {
+      "name": "Hingol Hut",
+      "cuisine": "Barbecue",
+      "price_tier": "Low"
+    }
+  ],
+  "essentials": [
+    "Hiking boots",
+    "Sun protection (hat, sunscreen)",
+    "Water bottles",
+    "Lightweight clothing",
+    "First aid kit",
+    "Binoculars for wildlife viewing"
+  ],
+  "shopping": [
+    "Local handicrafts",
+    "Traditional Balochi shawls",
+    "Desert-themed souvenirs"
+  ],
+  "hidden_gems": [
+    "Mud Volcanoes Area",
+    "Secluded hiking trails",
+    "Remote wildlife observation points"
+  ],
+  "province": "Balochistan",
+  "description": "The largest national park in Pakistan, showcasing an incredible lunar-like landscape of natural mud volcanoes, unique wind-carved rock formations like the 'Princess of Hope', and a river sanctuary that shelters rare wildlife.",
+  "off_season": "May to August (Harsh desert sun with temperatures regularly exceeding 45°C)",
+  "weather_by_season": {
+    "summer": "30°C to 46°C, dry desert conditions with direct sun exposure",
+    "autumn": "22°C to 34°C, arid, warm climate with changing canyon winds",
+    "winter": "12°C to 26°C, mild, excellent conditions for hiking and viewing rock structures"
+  },
+  "entry_and_permit_information": "Identity check-in is required at the wildlife sanctuary checkpost. Foreign travelers must have a valid security NOC from the Home Department to visit the park corridor along the Makran Coastal Highway.",
+  "nearest_airport": "Jinnah International Airport Karachi (KHI)",
+  "local_transportation_options": [
+    "Private 4x4 Offroader",
+    "Organized Tour Coasters"
+  ],
+  "recommended_duration_days": 1,
+  "tags": [
+    "desert-canyons",
+    "mud-volcanoes",
+    "wildlife",
+    "rock-formations",
+    "rugged"
+  ]
+}

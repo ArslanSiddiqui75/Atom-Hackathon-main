@@ -1,0 +1,102 @@
+{
+  "name": "Margalla Hills & Islamabad",
+  "type": [
+    "Mountains",
+    "Forest",
+    "Historical"
+  ],
+  "distance_from_reference": {
+    "distance_km": 7,
+    "drive_time": "~0 hours drive from Islamabad"
+  },
+  "coordinates": {
+    "lat": 33.7294,
+    "lon": 73.0931
+  },
+  "best_time_to_visit": "September to November (Autumn breeze), February to April (Spring bloom)",
+  "budget_range": "High",
+  "key_locations": [
+    "Margalla Hills National Park",
+    "Faisal Mosque",
+    "Monal Ridge",
+    "Lok Virsa Heritage Museum",
+    "Rawal Lake"
+  ],
+  "activities": [
+    "Margalla Trail 3 and 5 wilderness hiking",
+    "Faisal Mosque architectural tours",
+    "Monal Ridge mountain dining",
+    "Lok Virsa heritage museum visits",
+    "Rawal Lake bird-watching walks"
+  ],
+  "hotels": [
+    {
+      "name": "The Corner House Guest House (F-7)",
+      "price_tier": "Mid",
+      "description": "3-star (rating 4.4), ~PKR 9500/night. Amenities: Air Conditioned Rooms, Free Wi-Fi, Continental Breakfast, Secure Residential Location."
+    },
+    {
+      "name": "The Islamabad Serena Hotel",
+      "price_tier": "High",
+      "description": "5-star (rating 4.9), ~PKR 65000/night. Amenities: Luxury Spa Facilities, Temperature Controlled Pools, Mughal Architecture Gardens, Diplomatic Security Enclosure, Fine Dining Lounges."
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Monal",
+      "cuisine": "Pakistani",
+      "price_tier": "High"
+    },
+    {
+      "name": "Street 1 Cafe",
+      "cuisine": "Continental",
+      "price_tier": "Mid"
+    },
+    {
+      "name": "Chaat Gali",
+      "cuisine": "Street Food",
+      "price_tier": "Low"
+    }
+  ],
+  "essentials": [
+    "Hiking boots",
+    "Water bottle",
+    "Sunscreen",
+    "Light jacket",
+    "Binoculars for bird-watching"
+  ],
+  "shopping": [
+    "Handcrafted pottery",
+    "Traditional Pakistani textiles",
+    "Local spices",
+    "Artisan jewelry"
+  ],
+  "hidden_gems": [
+    "Shakarparian Park",
+    "Daman-e-Koh viewpoint",
+    "Pakistan Monument Museum"
+  ],
+  "province": "Islamabad Capital Territory",
+  "description": "The green, planned capital city nestled at the base of the Margalla Hills National Park. It blends modern architectural landmarks and high-end dining with accessible wilderness hiking trails and wildlife sanctuaries.",
+  "off_season": "June to July (Intense pre-monsoon heat waves up to 40°C)",
+  "weather_by_season": {
+    "summer": "24°C to 42°C, hot days followed by intense evening thunder and monsoon downpours",
+    "autumn": "14°C to 28°C, pleasant, clear days with mild, fresh evening air",
+    "winter": "3°C to 18°C, crisp, cold winter season with foggy mornings"
+  },
+  "entry_and_permit_information": "National park entry is free. Low-cost tickets are required at specific city cultural hubs like Lok Virsa Museum and Saidpur Heritage Village. No special permits needed for hiking trails.",
+  "nearest_airport": "Islamabad International Airport (ISB)",
+  "local_transportation_options": [
+    "App-Based Ride Hailing (Yango/InDrive)",
+    "Metro Bus System",
+    "Private Yellow Taxis"
+  ],
+  "recommended_duration_days": 2,
+  "tags": [
+    "capital",
+    "hills",
+    "urban",
+    "mosques",
+    "modern-infrastructure"
+  ]
+}
